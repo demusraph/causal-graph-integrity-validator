@@ -1,0 +1,13 @@
+[project]
+name = "causal-graph-integrity-validator"
+version = "0.1.0"
+description = "Automated structural validation for causal inference pipelines."
+dependencies = [
+    "pydantic>=2.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "jinja2>=3.1.0"
+]
+requires-python = ">=3.11"
